@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ja">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=divice-width,
+        initial-scale=1.0">
+        <title>石田ありさの自己紹介ページ</title>
+        <link rel="stylesheet" href="./style.css">
+    </head>
+    <body>    
+     <header class="site-header">
+       <h1>自己紹介</h1>
+       </header>
+        
+         <main class="practice-area">
+      <section class="level-card" id="level-1">
+        
+        <p id="message-text">まだボタンは押されていません。</p>
+        <img id="message-image" src="ishidaarisa.jpeg" alt="プロフィール写真">
+        <button type="button" id="change-message-button">
+          メッセージを表示する
+        </button>
+      </section>
+      <section class="level-card" id="level-2">
+        <h2>今日の気分</h2>
+        <p>1:とても悪い　　10:とてもいい</p>
+        <p>現在のカウント：<strong id="count-value">0</strong></p>
+        <button type="button" id="count-up-button">+1</button>
+        <button type="button" id="count-reset-button">リセット</button>
+      </section>
+      <section class="level-card" id="level-5">
+        <h2>開発者からのメッセージ</h2>
+        <form id="profile-form">
+          <label for="name-input">名前</label>
+          <input id="name-input" type="text" placeholder="例：ishida" />
+
+          <label for="mood-select">現在の時間帯</label>
+          <select id="mood-select">
+            <option value="今日も一日頑張ろう！">朝</option>
+            <option value="一日はまだまだこれから！">昼</option>
+            <option value="今日も一日お疲れ様^^">夜</option>
+            <option value="レポートは終わりましたか…？">深夜</option>
+          </select>
+
+
+          <button type="submit">自己紹介を表示</button>
+        </form>
+        <p id="profile-output">ここに入力結果が表示されます。</p>
+      </section>
+      <div class="content-block">
+        <h2>現在の気温</h2>
+            <p id="weather-output">読み込み中...</p>
+      <h3>所属しているサークル</h3>
+     
+      <div class="card">
+      <ul>
+          <li>FC.desafio(女子フットサルサークル)</li>
+          <li>七夕祭実行委員会</li>
+      </ul>
+    </div>
+
+      
+        <h3>アルバイト</h3>
+      <div class="card">
+        <ul>
+            <li>四季菜もり（湯田温泉の和食料理店）</li>
+            <a href="https://shikisaimori.jimdofree.com/" target="_blank">四季菜もりホームページ</a>
+            <li>LITALICOワンダー(オンラインプログラミング塾) </li>
+        </ul>
+      </div>
+      
+        <h3>関心のあること</h3>
+      <div class="card">
+        <ul>
+            <li>音楽 RADWIMPS
+            <a href="https://radwimps.jp/" target="_blank">
+                RADWIMPSホームページ
+            </a> 
+            </li>
+            
+            <li>プログラミング</li>
+            <li>キャンプ</li>
+            <li>料理</li>
+        </ul>
+      </div>
+     </section>
+     
+     <script src="./self_intro.js"></script>
+    </body>
+</html>
