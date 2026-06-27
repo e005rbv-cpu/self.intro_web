@@ -55,11 +55,12 @@ profileForm.addEventListener("submit", function (event) {
 });
 
 const weatherOutput = document.getElementById("weather-output");
-const url = "https://api.open-meteo.com/v1/forecast?latitude=34.1833&longitude=131.4667&models=jma_seamless&current=temperature_2m";
+const url = "https://api.open-meteo.com/v1/forecast?latitude=34.1859&longitude=131.4714&models=jma_seamless&current=temperature_2m";
+// const url = "https://api.openmeteo.com/v1/forecast?latitude=34.1859&longitude=131.4714&current=temprature_2m";
 fetch(url)
 .then(response => response.json())
 .then(data => {
-  console.log(data)
-// const temp = data.current.temperature_2m;
-// weatherOutput.textContent = "現在の気温: " + temp + "℃";
+  console.log(data.current.temperature_2m)
+const temp = data.current.temperature_2m;
+weatherOutput.textContent = "現在の気温: " + temp + "℃";
 });
